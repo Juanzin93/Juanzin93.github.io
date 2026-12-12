@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juan Tello · Python, AI and Linux developer</title>
+  <meta name="description" content="Juan Tello: self-taught Python developer in Orlando, FL. Builds and runs game servers, web apps and AI agents on his own Linux servers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <img class="portrait" src="img/portrait.jpg" alt="Portrait of Juan Tello" width="260" height="260">
+  <div class="intro">
+    <h1>Juan Tello</h1>
+    <h3>Python · AI/LLM applications · Linux servers</h3>
+    <p>Self-taught developer since 2019, based in Orlando, FL. I build systems and keep them running on my own Linux
+      servers: two live game worlds, a Django website, an autonomous LLM trading agent and AI-driven game characters.
+      I wrote game-server and desktop code by hand from 2022 to 2025; since 2026 I build larger systems with Claude
+      Code, where I design the system, set its rules and operate it.</p>
+    <div class="btn-group">
+      <a class="btn" href="https://github.com/Juanzin93">GitHub</a>
+      <a class="btn" href="https://linkedin.com/in/juan-tello">LinkedIn</a>
+      <a class="btn" href="mailto:juanzin.usa@gmail.com">Email me</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <h2>Projects</h2>
+
+    <article class="project featured">
+      <img src="img/ai-trader-dashboard.jpg" alt="AI Trader dashboard showing equity, positions and AI cost" loading="lazy">
+      <div>
+        <h3><a href="https://github.com/Juanzin93/ai-trader">AI Trader</a></h3>
+        <p class="tags">Python · FastAPI · SQLite · Claude API · Ollama · 2026</p>
+        <ul>
+          <li>Autonomous agent that scans ~12,700 US stocks every 5 seconds and asks an LLM for trade ideas. A
+            deterministic risk manager makes the decision; the AI can only propose. Paper trading only.</li>
+          <li>Runs 24/7 as a locked-down systemd service, reached through Cloudflare Tunnel with an Access login and no
+            open ports. Nightly backups, heartbeat checks and phone alerts.</li>
+          <li>Prompt caching and trimming cut ~15.5k billed tokens per call to ~10.2k; every AI call's cost is logged.</li>
+          <li>170 automated tests. Built with Claude Code.</li>
+        </ul>
+      </div>
+    </article>
+
+    <div class="grid">
+      <article class="project">
+        <h3><a href="https://bestserverots.com">BestServerRetro and Retrowar</a></h3>
+        <p class="tags">C++ · Lua · MySQL · CMake · 2022–present</p>
+        <p>MMORPG game servers I customize and host: refine orbs, arenas, dungeon instances, anti-rollback and restart
+          scripts. 138 Retrowar commits written by hand from 2022 to 2025. In 2026 I added Lucera, a second world with
+          ranked team matches and battle royale.</p>
+      </article>
+
+      <article class="project">
+        <h3><a href="https://github.com/Juanzin93/hero-brain">Hero Brain</a></h3>
+        <p class="tags">Python · Ollama · 2026</p>
+        <p>A local LLM decides where an autonomous in-game player hunts, trades and chats. A second service tests
+          changes on copies of the character and keeps only the ones that measure better.</p>
+      </article>
+
+      <article class="project">
+        <h3><a href="https://github.com/Juanzin93/django_otwebsite">Game website</a> and
+          <a href="https://github.com/Juanzin93/game-discord-bot">Discord bot</a></h3>
+        <p class="tags">Django · Python · Ollama · 2025–present</p>
+        <p>The live website for my game: accounts, highscores per world, a player market and staff-only admin pages.
+          The Discord bot answers players with a local LLM and posts client updates from git commits.</p>
+      </article>
+
+      <article class="project">
+        <h3><a href="https://github.com/Juanzin93/insurance-agency-desk">Agency Desk</a></h3>
+        <p class="tags">Python · Tkinter · SQLite · 2022</p>
+        <p>A client and quote tracker I built on my own to pitch to the insurance agency I worked for. Later cleanup:
+          salted password hashing, two bug fixes and a tested database module.</p>
+      </article>
+
+      <article class="project">
+        <h3><a href="https://floridacontractormatch.com">Florida Contractor Match</a></h3>
+        <p class="tags">FastAPI · SQLite · Twilio · Stripe</p>
+        <p>Matches homeowners with Florida contractors using public permit, license and parcel data. Live, with no
+          customer base yet.</p>
+      </article>
+
+      <article class="project">
+        <h3>Earlier work</h3>
+        <p class="tags">Django · SwiftUI</p>
+        <p><a href="https://github.com/Juanzin93/flooring_site">flooring_site</a>, a Django store (2024), and
+          <a href="https://github.com/Juanzin93/amor_em_pedacos_swiftUI">AmorEmPedacos</a>, a SwiftUI macOS admin
+          app (2025).</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Languages</dt><dd>Python, C++, Lua, SQL, Bash; working knowledge of Swift/SwiftUI</dd>
+      <dt>Backend and web</dt><dd>FastAPI, Django, REST APIs, SQLite, MySQL/MariaDB, Apache2</dd>
+      <dt>AI/LLM</dt><dd>Claude API (structured outputs, prompt caching, cost tracking), Ollama, scikit-learn</dd>
+      <dt>Linux and operations</dt><dd>Ubuntu Server, systemd, cron, SSH, ufw, Let's Encrypt, Cloudflare Tunnel, backups and monitoring</dd>
+      <dt>Tooling</dt><dd>Git/GitHub, CMake, pytest, PyInstaller, Docker (basic)</dd>
+      <dt>Hosting</dt><dd>Ubuntu servers on AWS EC2, Google Cloud and OVH</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Certificates</h2>
+    <p>HarvardX CS50x: Introduction to Computer Science, verified certificate, 2025
+      (<a href="https://courses.edx.org/certificates/120ae6b81da949b5aad52b26b49c8125">verify on edX</a>).</p>
+    <div class="cert-grid">
+      <img src="img/harvardx-certificate.jpg" alt="HarvardX verified certificate for CS50x, issued June 30, 2025" loading="lazy">
+      <img src="img/cs50x-certificate.jpg" alt="CS50 certificate of completion for CS50x, 2025" loading="lazy">
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>English and Portuguese fluent · Spanish advanced · Orlando, FL</p>
+</footer>
+
+</body>
+</html>
